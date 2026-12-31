@@ -1,0 +1,13 @@
+# Build output
+build/
+dist/
+*.dmg
+*.dmg.sig
+assets/adapter/
+third_party/mediaremote-adapter/build/
+
+# macOS & local files
+.DS_Store
+.env*
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/

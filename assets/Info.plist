@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>NotchFlow</string>
+	<key>CFBundleExecutable</key>
+	<string>NotchFlow</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>app.notchflow.mac</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>NotchFlow</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0.0</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>NotchFlow actions</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>notchflow</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>100</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.utilities</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>MDItemKeywords</key>
+	<string>dynamic,island,notch,media,notifications,downloads,focus,hud,liquid-glass</string>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>NotchFlow controls what's playing from the island, saves your notes to the Notes app if you connect it, and asks Finder to put a file back when you undo moving it to the Trash.</string>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>NotchFlow analyzes your Mac's audio output while music is playing so the notch visualizer reacts live to the bass and beat.</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>NotchFlow shows connected mice, headphones, AirPods, speakers, and other Bluetooth devices on the notch, and finds nearby devices for local Drop file sharing.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_FC9F5ED42C8A._tcp</string>
+	</array>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>NotchFlow shows your next meeting in the island with a one-click Join button.</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>NotchFlow Drop finds PCs and phones on your local network and sends files directly to them without using the internet.</string>
+	<key>NSServices</key>
+	<array>
+		<dict>
+			<key>NSMenuItem</key>
+			<dict>
+				<key>default</key>
+				<string>Send with NotchFlow Drop</string>
+			</dict>
+			<key>NSMessage</key>
+			<string>dropFiles</string>
+			<key>NSRequiredContext</key>
+			<dict/>
+			<key>NSSendFileTypes</key>
+			<array>
+				<string>public.item</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>
